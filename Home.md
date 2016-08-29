@@ -8,10 +8,12 @@ Objective for this page is to check if we can use github to move everything from
 
 > Assembla is the tool we use now.
 
-1. 1 Option 1
-1. 2 Option 2
-1. 3 Option 3
+### Numbered list
+1. Option 1
+1. Option 2
+1. Option 3
 
+### Unnumbered list
 * Option 1
 * Option 2
 * Option 3
