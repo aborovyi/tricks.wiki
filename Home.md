@@ -17,3 +17,8 @@ Objective for this page is to check if we can use github to move everything from
 * Option 1
 * Option 2
 * Option 3
+
+### Reference code
+    def __init__(self, *args, **kwargs):
+      self.a = args[1]
+      self.b = kwargs.get("example") if example in kwargs else None
