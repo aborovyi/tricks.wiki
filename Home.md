@@ -3,3 +3,7 @@ Welcome to the tricks wiki!
 # Purpose
 This is the first page, I use to check how github's wiki can be used.
 
+## Objective
+Objective for this page is to check if we can use github to move everything from Assembla.
+> Assembla is the tool we use now.
+
